@@ -1,0 +1,58 @@
+@import "./reset.css";
+/* This is a custom font from google fonts */
+@import url("https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300..900&display=swap");
+
+/*
+  Add your own rules below.
+  The reset file above normalizes spacing and box model so pages look more
+  consistent across browsers — you usually leave it as-is and build on top.
+*/
+
+:root {
+  --font-family: "Frank Ruhl Libre", serif;
+}
+
+body {
+  font-family: sans-serif;
+  color: #222;
+  background: #fff;
+  padding: 1rem;
+  max-width: 60rem;
+  margin: 0 auto;
+}
+
+/* Hebrew sample blocks */
+.rtl {
+  direction: rtl;
+}
+
+/* Form labels paired with .is-error / .is-valid inputs */
+.error {
+  color: #b00020;
+}
+
+.valid {
+  color: #0d6e3e;
+}
+
+.is-error {
+  outline: 1px solid #b00020;
+}
+
+.is-valid {
+  outline: 1px solid #0d6e3e;
+}
+
+/* Checkbox and radio field lists */
+.list {
+  list-style-type: disc;
+}
+
+.list--bare {
+  list-style: none;
+  padding-left: 0;
+}
+
+.radio {
+  margin: 0;
+}
